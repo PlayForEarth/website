@@ -495,6 +495,15 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
   #business-case table.roi th,
   #business-case table.roi td { padding: 10px 10px; font-size: 0.78rem; }
 }
+.pricing-setup-note { margin-top: 28px; font-size: 0.8rem; color: var(--ink-light); text-align: center; }
+.founder { background: var(--bg2); border-top: 1px solid var(--border); }
+.founder-row { display: flex; align-items: center; gap: 40px; max-width: 900px; }
+.founder-photo img { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; display: block; border: 4px solid white; box-shadow: 0 8px 24px rgba(18,39,26,0.08); }
+.founder-name { font-size: 1.35rem; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+.founder-role { font-size: 0.85rem; color: var(--green); font-weight: 700; margin-bottom: 14px; }
+.founder-bio { font-size: 1rem; color: var(--ink-light); line-height: 1.7; margin-bottom: 16px; }
+.founder-links { display: flex; gap: 20px; flex-wrap: wrap; }
+@media (max-width: 700px) { .founder-row { flex-direction: column; align-items: flex-start; gap: 20px; } .founder-photo img { width: 120px; height: 120px; } }
 </style>
 </head>
 <body>
@@ -537,7 +546,7 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
     <div class="hero-content">
       <div class="hero-eyebrow">From visits already happening</div>
       <h1>Shelf availability and collection data.<br><em>Every rep visit.</em></h1>
-      <p class="hero-problem"><strong>Do you know which outlets were actually covered today?</strong><br><br>After distribution, companies go blind. Play for Earth closes that gap. Every rep visit confirms shelf execution, retailer activity, and collection-point activity in under 30 seconds.<br><br><strong>No new headcount. No new infrastructure.</strong></p>
+      <p class="hero-problem"><strong>Do you know which outlets were actually covered today?</strong><br><br>After distribution, most companies cannot see what happens on the shelf. Your reps already visit those shops. We turn each visit into verified data. Every rep visit confirms shelf execution, retailer activity, and collection-point activity in under 30 seconds.<br><br><strong>No new headcount. No new infrastructure.</strong></p>
       <div class="hero-actions">
         <a href="/contact" class="btn-primary btn-large">Start a Pilot</a>
         <a href="#how" class="btn-ghost">See how it works &rarr;</a>
@@ -760,6 +769,27 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
 </section>
 
 <!-- PRICING -->
+<section id="founder" class="founder">
+  <div class="section-inner">
+    <div class="section-eyebrow">Who's behind this</div>
+    <div class="founder-row">
+      <picture class="founder-photo">
+        <source srcset="/images/founder.webp" type="image/webp">
+        <img src="/images/founder.jpg" alt="Clément Chabot" width="160" height="160" loading="lazy">
+      </picture>
+      <div>
+        <div class="founder-name">Clément Chabot, PharmD</div>
+        <div class="founder-role">Founder, Play for Earth &middot; Nairobi, Kenya</div>
+        <p class="founder-bio">Pharmacist and marketer (PharmD, HEC Paris). Ran UCARE Pharmacy, a 20-site retail chain in Cambodia, and spent 13 years working in Southeast Asia before moving to Nairobi. Built Play for Earth to turn the visits sales teams already make into verified data.</p>
+        <div class="founder-links">
+          <a href="mailto:hello@playforearth.org" class="btn-ghost">Email me &rarr;</a>
+          <a href="https://www.linkedin.com/in/clementchabot/" target="_blank" rel="noopener" class="btn-ghost">LinkedIn &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="pricing">
   <div class="section-inner">
     <div class="section-eyebrow">Pricing</div>
@@ -776,7 +806,7 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
           <li>Full rep activation &amp; onboarding</li>
           <li>Geo-validation + photo verification</li>
           <li>Territory dashboard access</li>
-          <li>Setup fee included</li>
+          <li>Setup included in pilot price</li>
         </ul>
         <div class="price-setup" style="border-color:rgba(26,140,63,0.2);color:var(--green);font-weight:700;">All-in. Excl. taxes.<em style="color:var(--ink-light);font-weight:500;">Setup fee waived on conversion to annual plan.</em></div>
       </div>
@@ -810,6 +840,7 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
         <div class="price-setup">One-time territory setup: $20K<em>Waived when converting from Territory Pilot.</em></div>
       </div>
     </div>
+    <p class="pricing-setup-note">Setup is included in the pilot. On Standard and Intelligence, a one-time $20K setup fee applies.</p>
   </div>
 </section>
 
@@ -879,10 +910,10 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
       <div class="footer-col">
         <h5>Markets</h5>
         <ul>
-          <li><a href="#markets">Kenya</a></li>
-          <li><a href="#markets">Vietnam</a></li>
-          <li><a href="#markets">Tanzania</a></li>
-          <li><a href="#markets">Malaysia</a></li>
+          <li><span style="font-size:0.86rem;color:rgba(255,255,255,0.5);">Kenya</span></li>
+          <li><span style="font-size:0.86rem;color:rgba(255,255,255,0.5);">Vietnam</span></li>
+          <li><span style="font-size:0.86rem;color:rgba(255,255,255,0.5);">Tanzania</span></li>
+          <li><span style="font-size:0.86rem;color:rgba(255,255,255,0.5);">Malaysia</span></li>
         </ul>
       </div>
       <div class="footer-col">
