@@ -495,6 +495,15 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
   #business-case table.roi th,
   #business-case table.roi td { padding: 10px 10px; font-size: 0.78rem; }
 }
+.pricing-setup-note { margin-top: 28px; font-size: 0.8rem; color: var(--ink-light); text-align: center; }
+.founder { background: var(--bg2); border-top: 1px solid var(--border); padding-top: 40px; padding-bottom: 40px; }
+.founder-strip { display: flex; align-items: center; gap: 20px; max-width: 900px; text-decoration: none; color: var(--ink-light); }
+.founder-strip img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; display: block; border: 3px solid white; flex-shrink: 0; }
+.founder-strip-text { font-size: 1rem; line-height: 1.6; }
+.founder-strip-text strong { color: var(--ink); }
+.founder-strip-cta { font-weight: 700; color: var(--green); white-space: nowrap; }
+.founder-strip:hover .founder-strip-cta { text-decoration: underline; }
+@media (max-width: 700px) { .founder-strip { flex-wrap: wrap; gap: 14px; } .founder-strip img { width: 56px; height: 56px; } }
 </style>
 </head>
 <body>
@@ -537,7 +546,7 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
     <div class="hero-content">
       <div class="hero-eyebrow">From visits already happening</div>
       <h1>Shelf availability and collection data.<br><em>Every rep visit.</em></h1>
-      <p class="hero-problem"><strong>Do you know which outlets were actually covered today?</strong><br><br>After distribution, companies go blind. Play for Earth closes that gap. Every rep visit confirms shelf execution, retailer activity, and collection-point activity in under 30 seconds.<br><br><strong>No new headcount. No new infrastructure.</strong></p>
+      <p class="hero-problem"><strong>Do you know which outlets were actually covered today?</strong><br><br>After distribution, most companies cannot see what happens on the shelf. Your reps already visit those shops. We turn each visit into verified data. Every rep visit confirms shelf execution, retailer activity, and collection-point activity in under 30 seconds.<br><br><strong>No new headcount. No new infrastructure.</strong></p>
       <div class="hero-actions">
         <a href="/contact" class="btn-primary btn-large">Start a Pilot</a>
         <a href="#how" class="btn-ghost">See how it works &rarr;</a>
@@ -760,6 +769,19 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
 </section>
 
 <!-- PRICING -->
+<section id="founder" class="founder">
+  <div class="section-inner">
+    <a href="/about" class="founder-strip">
+      <picture>
+        <source srcset="/images/founder.webp" type="image/webp">
+        <img src="/images/founder.jpg" alt="Clément Chabot" width="72" height="72" loading="lazy">
+      </picture>
+      <span class="founder-strip-text"><strong>Built in Nairobi by Clément Chabot, PharmD.</strong> Pharmacist and marketer, ran a 20-site retail chain in Cambodia.</span>
+      <span class="founder-strip-cta">About us &rarr;</span>
+    </a>
+  </div>
+</section>
+
 <section id="pricing">
   <div class="section-inner">
     <div class="section-eyebrow">Pricing</div>
@@ -776,7 +798,7 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
           <li>Full rep activation &amp; onboarding</li>
           <li>Geo-validation + photo verification</li>
           <li>Territory dashboard access</li>
-          <li>Setup fee included</li>
+          <li>Setup included in pilot price</li>
         </ul>
         <div class="price-setup" style="border-color:rgba(26,140,63,0.2);color:var(--green);font-weight:700;">All-in. Excl. taxes.<em style="color:var(--ink-light);font-weight:500;">Setup fee waived on conversion to annual plan.</em></div>
       </div>
@@ -810,6 +832,7 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
         <div class="price-setup">One-time territory setup: $20K<em>Waived when converting from Territory Pilot.</em></div>
       </div>
     </div>
+    <p class="pricing-setup-note">Setup is included in the pilot. On Standard and Intelligence, a one-time $20K setup fee applies.</p>
   </div>
 </section>
 
@@ -879,16 +902,17 @@ footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.06); p
       <div class="footer-col">
         <h5>Markets</h5>
         <ul>
-          <li><a href="#markets">Kenya</a></li>
-          <li><a href="#markets">Vietnam</a></li>
-          <li><a href="#markets">Tanzania</a></li>
-          <li><a href="#markets">Malaysia</a></li>
+          <li><span style="font-size:0.86rem;color:rgba(255,255,255,0.5);">Kenya</span></li>
+          <li><span style="font-size:0.86rem;color:rgba(255,255,255,0.5);">Vietnam</span></li>
+          <li><span style="font-size:0.86rem;color:rgba(255,255,255,0.5);">Tanzania</span></li>
+          <li><span style="font-size:0.86rem;color:rgba(255,255,255,0.5);">Malaysia</span></li>
         </ul>
       </div>
       <div class="footer-col">
         <h5>Company</h5>
         <ul>
           <li><a href="#traction">Traction</a></li>
+          <li><a href="/about">About us</a></li>
           <li><a href="/contact">Contact</a></li>
           <li><a href="/faq">FAQ</a></li>
           <li><a href="/terms">Terms</a></li>
